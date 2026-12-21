@@ -41,12 +41,31 @@ export default {
                     <h1>{{ level.name }}</h1>
                     <LevelAuthors :author="level.author" :creators="level.creators" :verifier="level.verifier"></LevelAuthors>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
-                    <ul class="stats">
-                        <li>
-                            <div class="type-title-sm">STATUS</div>
-                            <p>{{ level.id }}</p>
-                        </li>
-                    </ul>
+<ul class="stats">
+    <!-- NIVEL VERIFICADO: ID, puntos y password -->
+    <template v-if="isVerified">
+        <li>
+            <div class="type-title-sm">ID</div>
+            <p>{{ level.id }}</p>
+        </li>
+        <li>
+            <div class="type-title-sm">Points when completed</div>
+            <p>{{ score(selected + 1, 100, level.percentToQualify) }}</p>
+        </li>
+        <li>
+            <div class="type-title-sm">Password</div>
+            <p>{{ level.password || 'Free to Copy' }}</p>
+        </li>
+    </template>
+
+    <!-- NIVEL SIN VERIFICAR: solo status -->
+    <template v-else>
+        <li>
+            <div class="type-title-sm">STATUS</div>
+            <p>{{ level.status || 'Unverified' }}</p>
+        </li>
+    </template>
+</ul>
                 </div>
                 <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
                     <p>(ノಠ益ಠ)ノ彡┻━┻</p>
@@ -109,14 +128,13 @@ export default {
         store
     }),
     computed: {
-        level() {
-            return this.list[this.selected][0];
-        },
-        video() {
-            if (!this.level.showcase) {
-                return embed(this.level.verification);
-            }
-
+    level() {
+        return this.list[this.selected][0];
+    },
+    isVerified() {
+        return Number(this.level?.verified) === 1;
+            },
+    video() {
             return embed(
                 this.toggledShowcase
                     ? this.level.showcase

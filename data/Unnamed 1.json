@@ -1,4 +1,6 @@
 {
+    "verified": 1,
+    "status": "",
     "id": 149903099,
     "name": "Unnamed 1",
     "author": "AxolotMix",
@@ -8,8 +10,5 @@
     "percentToQualify": 50,
     "password": "Free to copy",
     "records": [
-        {
-
-        }
     ]
 }

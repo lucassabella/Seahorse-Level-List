@@ -1,5 +1,7 @@
 {
-    "id": "Verifiying",
+    "verified": 0,
+    "status": "Verifiying",
+    "id": "",
     "name": "DyCripy",
     "author": "AxolotMix",
     "creators": [],

@@ -1,5 +1,7 @@
 {
-    "id": "Verifiying (64%)",
+        "verified": 0,
+    "status": "Verifiying (64%)",
+    "id": "",
     "name": "Time Explorer",
     "author": "LucasLoco08",
     "creators": [],

@@ -1,5 +1,7 @@
 {
-    "id": "Verification not started",
+    "verified": 0,
+    "status": "Verification not started",
+    "id": "",
     "name": "Binary Data",
     "author": "AxolotMix",
     "creators": [],
