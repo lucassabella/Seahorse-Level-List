@@ -1,0 +1,18 @@
+{
+    "id": 0,
+    "name": "DyCripy",
+    "author": "AxolotMix",
+    "creators": [],
+    "verifier": "AxolotMix",
+    "verification": "https://www.youtube.com/watch?v=cs3R_Fq38Kg",
+    "percentToQualify": 50,
+    "password": "Free to copy",
+    "records": [
+        {
+            "user": "LucasLoco08",
+            "link": "_blank",
+            "percent": 72,
+            "hz": 74
+        }
+    ]
+}
