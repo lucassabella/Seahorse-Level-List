@@ -10,5 +10,17 @@
     "percentToQualify": 50,
     "password": "Free to copy",
     "records": [
+         {
+            "user": "Macucasss",
+            "link": "#",
+            "percent": 100,
+            "hz": 75
+        },
+        {
+            "user": "LucasLoco08",
+            "link": "#",
+            "percent": 72,
+            "hz": 75
+        }
     ]
 }
