@@ -11,10 +11,16 @@
     "password": "Free to copy",
     "records": [
         {
+            "user": "Macucasss",
+            "link": "#",
+            "percent": 100,
+            "hz": 75
+        },
+        {
             "user": "LucasLoco08",
-            "link": "_blank",
-            "percent": 72,
-            "hz": 74
+            "link": "#",
+            "percent": 91,
+            "hz": 75
         }
     ]
 }
